@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Φόρμα Συγγραφέα — Βιβλιοθήκη</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="books.html" class="brand">📚 Βιβλιοθήκη</a>
+  <a href="books.html">Βιβλία</a>
+  <a href="authors.html">Συγγραφείς</a>
+</nav>
+
+<div class="container">
+  <div class="page-header">
+    <h1 id="form-title">Νέος Συγγραφέας</h1>
+    <a href="authors.html" class="btn btn-ghost">← Πίσω</a>
+  </div>
+
+  <div class="form-card">
+    <h2 id="form-subtitle">Συμπλήρωσε τα στοιχεία</h2>
+
+    <div class="form-group">
+      <label for="name">Όνομα *</label>
+      <input type="text" id="name" placeholder="π.χ. Νίκος Καζαντζάκης" required>
+    </div>
+
+    <div class="form-group">
+      <label for="nationality">Εθνικότητα</label>
+      <input type="text" id="nationality" placeholder="π.χ. Ελληνική">
+    </div>
+
+    <div class="form-group">
+      <label for="dateofbirth">Έτος Γέννησης</label>
+      <input type="number" id="dateofbirth" placeholder="π.χ. 1883" min="1000" max="2100">
+    </div>
+
+    <div class="form-actions">
+      <button class="btn btn-primary" onclick="saveAuthor()">💾 Αποθήκευση</button>
+      <a href="authors.html" class="btn btn-ghost">Ακύρωση</a>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/author-form.js"></script>
+</body>
+</html>

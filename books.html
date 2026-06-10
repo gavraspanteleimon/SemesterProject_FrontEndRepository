@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Βιβλία — Βιβλιοθήκη</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <a href="books.html" class="brand">📚 Βιβλιοθήκη</a>
+  <a href="books.html">Βιβλία</a>
+  <a href="authors.html">Συγγραφείς</a>
+</nav>
+
+<div class="container">
+  <div class="page-header">
+    <h1>Βιβλία</h1>
+    <a href="book-form.html" class="btn btn-primary">+ Νέο Βιβλίο</a>
+  </div>
+
+  <div class="card">
+    <div id="content" class="spinner">Φόρτωση…</div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="js/api.js"></script>
+<script src="js/books.js"></script>
+</body>
+</html>
